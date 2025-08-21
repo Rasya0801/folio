@@ -1,0 +1,52 @@
+body {
+  font-family: Verdana, Geneva, sans-serif;
+  background: linear-gradient(to right, #e208ff, #0acbfc);
+  color: #ffffff;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+    }
+
+h1 {
+  background: #ffffff;
+  color: rgb(0, 0, 0);
+  padding: 15px;
+  margin: 0;
+    }  
+
+p a {
+  color: #ffffff;
+  text-decoration: none;
+  margin: 10px;
+  font-weight: bold;
+    }
+
+p a:hover {
+  text-decoration: underline;
+    }
+
+h2 {
+  font-family: Verdana, Geneva, sans-serif;  
+  color: #ffffff;
+  margin-top: 20px;
+    }
+
+.gambar {
+  margin: 15px 0;
+  border-radius: 10px;
+  border: 2px solid #ffffff;
+    }
+
+.footer {
+  background: #ffffff;
+  color: rgb(0, 0, 0);
+  padding: 10px;
+  margin-top: 10px;
+    }
+
+.daftar-proyek {
+  text-align: center;
+  list-style-position: inside;
+  padding: 0;
+    }
